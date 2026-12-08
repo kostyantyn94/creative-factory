@@ -1,0 +1,2884 @@
+{
+  "record": {
+    "at": "2026-12-08T02:24:39.611Z",
+    "dry_run": true,
+    "campaign_id": "dryrun_campaigns_49",
+    "ad_sets": [
+      {
+        "id": "dryrun_adsets_50",
+        "name": "en-US | Feed | 2026-12-08",
+        "locale": "en-US",
+        "placement": "feed"
+      },
+      {
+        "id": "dryrun_adsets_59",
+        "name": "en-US | Reels & Stories | 2026-12-08",
+        "locale": "en-US",
+        "placement": "vertical"
+      },
+      {
+        "id": "dryrun_adsets_68",
+        "name": "de-DE | Feed | 2026-12-08",
+        "locale": "de-DE",
+        "placement": "feed"
+      },
+      {
+        "id": "dryrun_adsets_77",
+        "name": "de-DE | Reels & Stories | 2026-12-08",
+        "locale": "de-DE",
+        "placement": "vertical"
+      },
+      {
+        "id": "dryrun_adsets_86",
+        "name": "fr-FR | Feed | 2026-12-08",
+        "locale": "fr-FR",
+        "placement": "feed"
+      },
+      {
+        "id": "dryrun_adsets_95",
+        "name": "fr-FR | Reels & Stories | 2026-12-08",
+        "locale": "fr-FR",
+        "placement": "vertical"
+      },
+      {
+        "id": "dryrun_adsets_104",
+        "name": "es-ES | Feed | 2026-12-08",
+        "locale": "es-ES",
+        "placement": "feed"
+      },
+      {
+        "id": "dryrun_adsets_113",
+        "name": "es-ES | Reels & Stories | 2026-12-08",
+        "locale": "es-ES",
+        "placement": "vertical"
+      },
+      {
+        "id": "dryrun_adsets_122",
+        "name": "pt-BR | Feed | 2026-12-08",
+        "locale": "pt-BR",
+        "placement": "feed"
+      },
+      {
+        "id": "dryrun_adsets_131",
+        "name": "pt-BR | Reels & Stories | 2026-12-08",
+        "locale": "pt-BR",
+        "placement": "vertical"
+      },
+      {
+        "id": "dryrun_adsets_140",
+        "name": "it-IT | Feed | 2026-12-08",
+        "locale": "it-IT",
+        "placement": "feed"
+      },
+      {
+        "id": "dryrun_adsets_149",
+        "name": "it-IT | Reels & Stories | 2026-12-08",
+        "locale": "it-IT",
+        "placement": "vertical"
+      }
+    ],
+    "ads": [
+      {
+        "id": "dryrun_ads_52",
+        "creative_id": "c1_en-US_4x5",
+        "ad_set_id": "dryrun_adsets_50"
+      },
+      {
+        "id": "dryrun_ads_54",
+        "creative_id": "c2_en-US_4x5",
+        "ad_set_id": "dryrun_adsets_50"
+      },
+      {
+        "id": "dryrun_ads_56",
+        "creative_id": "c3_en-US_4x5",
+        "ad_set_id": "dryrun_adsets_50"
+      },
+      {
+        "id": "dryrun_ads_58",
+        "creative_id": "c4_en-US_4x5",
+        "ad_set_id": "dryrun_adsets_50"
+      },
+      {
+        "id": "dryrun_ads_61",
+        "creative_id": "c1_en-US_9x16",
+        "ad_set_id": "dryrun_adsets_59"
+      },
+      {
+        "id": "dryrun_ads_63",
+        "creative_id": "c2_en-US_9x16",
+        "ad_set_id": "dryrun_adsets_59"
+      },
+      {
+        "id": "dryrun_ads_65",
+        "creative_id": "c3_en-US_9x16",
+        "ad_set_id": "dryrun_adsets_59"
+      },
+      {
+        "id": "dryrun_ads_67",
+        "creative_id": "c4_en-US_9x16",
+        "ad_set_id": "dryrun_adsets_59"
+      },
+      {
+        "id": "dryrun_ads_70",
+        "creative_id": "c1_de-DE_4x5",
+        "ad_set_id": "dryrun_adsets_68"
+      },
+      {
+        "id": "dryrun_ads_72",
+        "creative_id": "c2_de-DE_4x5",
+        "ad_set_id": "dryrun_adsets_68"
+      },
+      {
+        "id": "dryrun_ads_74",
+        "creative_id": "c3_de-DE_4x5",
+        "ad_set_id": "dryrun_adsets_68"
+      },
+      {
+        "id": "dryrun_ads_76",
+        "creative_id": "c4_de-DE_4x5",
+        "ad_set_id": "dryrun_adsets_68"
+      },
+      {
+        "id": "dryrun_ads_79",
+        "creative_id": "c1_de-DE_9x16",
+        "ad_set_id": "dryrun_adsets_77"
+      },
+      {
+        "id": "dryrun_ads_81",
+        "creative_id": "c2_de-DE_9x16",
+        "ad_set_id": "dryrun_adsets_77"
+      },
+      {
+        "id": "dryrun_ads_83",
+        "creative_id": "c3_de-DE_9x16",
+        "ad_set_id": "dryrun_adsets_77"
+      },
+      {
+        "id": "dryrun_ads_85",
+        "creative_id": "c4_de-DE_9x16",
+        "ad_set_id": "dryrun_adsets_77"
+      },
+      {
+        "id": "dryrun_ads_88",
+        "creative_id": "c1_fr-FR_4x5",
+        "ad_set_id": "dryrun_adsets_86"
+      },
+      {
+        "id": "dryrun_ads_90",
+        "creative_id": "c2_fr-FR_4x5",
+        "ad_set_id": "dryrun_adsets_86"
+      },
+      {
+        "id": "dryrun_ads_92",
+        "creative_id": "c3_fr-FR_4x5",
+        "ad_set_id": "dryrun_adsets_86"
+      },
+      {
+        "id": "dryrun_ads_94",
+        "creative_id": "c4_fr-FR_4x5",
+        "ad_set_id": "dryrun_adsets_86"
+      },
+      {
+        "id": "dryrun_ads_97",
+        "creative_id": "c1_fr-FR_9x16",
+        "ad_set_id": "dryrun_adsets_95"
+      },
+      {
+        "id": "dryrun_ads_99",
+        "creative_id": "c2_fr-FR_9x16",
+        "ad_set_id": "dryrun_adsets_95"
+      },
+      {
+        "id": "dryrun_ads_101",
+        "creative_id": "c3_fr-FR_9x16",
+        "ad_set_id": "dryrun_adsets_95"
+      },
+      {
+        "id": "dryrun_ads_103",
+        "creative_id": "c4_fr-FR_9x16",
+        "ad_set_id": "dryrun_adsets_95"
+      },
+      {
+        "id": "dryrun_ads_106",
+        "creative_id": "c1_es-ES_4x5",
+        "ad_set_id": "dryrun_adsets_104"
+      },
+      {
+        "id": "dryrun_ads_108",
+        "creative_id": "c2_es-ES_4x5",
+        "ad_set_id": "dryrun_adsets_104"
+      },
+      {
+        "id": "dryrun_ads_110",
+        "creative_id": "c3_es-ES_4x5",
+        "ad_set_id": "dryrun_adsets_104"
+      },
+      {
+        "id": "dryrun_ads_112",
+        "creative_id": "c4_es-ES_4x5",
+        "ad_set_id": "dryrun_adsets_104"
+      },
+      {
+        "id": "dryrun_ads_115",
+        "creative_id": "c1_es-ES_9x16",
+        "ad_set_id": "dryrun_adsets_113"
+      },
+      {
+        "id": "dryrun_ads_117",
+        "creative_id": "c2_es-ES_9x16",
+        "ad_set_id": "dryrun_adsets_113"
+      },
+      {
+        "id": "dryrun_ads_119",
+        "creative_id": "c3_es-ES_9x16",
+        "ad_set_id": "dryrun_adsets_113"
+      },
+      {
+        "id": "dryrun_ads_121",
+        "creative_id": "c4_es-ES_9x16",
+        "ad_set_id": "dryrun_adsets_113"
+      },
+      {
+        "id": "dryrun_ads_124",
+        "creative_id": "c1_pt-BR_4x5",
+        "ad_set_id": "dryrun_adsets_122"
+      },
+      {
+        "id": "dryrun_ads_126",
+        "creative_id": "c2_pt-BR_4x5",
+        "ad_set_id": "dryrun_adsets_122"
+      },
+      {
+        "id": "dryrun_ads_128",
+        "creative_id": "c3_pt-BR_4x5",
+        "ad_set_id": "dryrun_adsets_122"
+      },
+      {
+        "id": "dryrun_ads_130",
+        "creative_id": "c4_pt-BR_4x5",
+        "ad_set_id": "dryrun_adsets_122"
+      },
+      {
+        "id": "dryrun_ads_133",
+        "creative_id": "c1_pt-BR_9x16",
+        "ad_set_id": "dryrun_adsets_131"
+      },
+      {
+        "id": "dryrun_ads_135",
+        "creative_id": "c2_pt-BR_9x16",
+        "ad_set_id": "dryrun_adsets_131"
+      },
+      {
+        "id": "dryrun_ads_137",
+        "creative_id": "c3_pt-BR_9x16",
+        "ad_set_id": "dryrun_adsets_131"
+      },
+      {
+        "id": "dryrun_ads_139",
+        "creative_id": "c4_pt-BR_9x16",
+        "ad_set_id": "dryrun_adsets_131"
+      },
+      {
+        "id": "dryrun_ads_142",
+        "creative_id": "c1_it-IT_4x5",
+        "ad_set_id": "dryrun_adsets_140"
+      },
+      {
+        "id": "dryrun_ads_144",
+        "creative_id": "c2_it-IT_4x5",
+        "ad_set_id": "dryrun_adsets_140"
+      },
+      {
+        "id": "dryrun_ads_146",
+        "creative_id": "c3_it-IT_4x5",
+        "ad_set_id": "dryrun_adsets_140"
+      },
+      {
+        "id": "dryrun_ads_148",
+        "creative_id": "c4_it-IT_4x5",
+        "ad_set_id": "dryrun_adsets_140"
+      },
+      {
+        "id": "dryrun_ads_151",
+        "creative_id": "c1_it-IT_9x16",
+        "ad_set_id": "dryrun_adsets_149"
+      },
+      {
+        "id": "dryrun_ads_153",
+        "creative_id": "c2_it-IT_9x16",
+        "ad_set_id": "dryrun_adsets_149"
+      },
+      {
+        "id": "dryrun_ads_155",
+        "creative_id": "c3_it-IT_9x16",
+        "ad_set_id": "dryrun_adsets_149"
+      },
+      {
+        "id": "dryrun_ads_157",
+        "creative_id": "c4_it-IT_9x16",
+        "ad_set_id": "dryrun_adsets_149"
+      }
+    ]
+  },
+  "calls": [
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_en-US_4x5.jpg",
+        "bytes": "<75 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_en-US_4x5.jpg",
+        "bytes": "<73 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_en-US_4x5.jpg",
+        "bytes": "<72 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_en-US_4x5.jpg",
+        "bytes": "<69 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_en-US_9x16.jpg",
+        "bytes": "<84 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_en-US_9x16.jpg",
+        "bytes": "<81 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_en-US_9x16.jpg",
+        "bytes": "<85 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_en-US_9x16.jpg",
+        "bytes": "<79 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_de-DE_4x5.jpg",
+        "bytes": "<77 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_de-DE_4x5.jpg",
+        "bytes": "<75 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_de-DE_4x5.jpg",
+        "bytes": "<76 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_de-DE_4x5.jpg",
+        "bytes": "<72 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_de-DE_9x16.jpg",
+        "bytes": "<88 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_de-DE_9x16.jpg",
+        "bytes": "<83 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_de-DE_9x16.jpg",
+        "bytes": "<87 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_de-DE_9x16.jpg",
+        "bytes": "<83 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_fr-FR_4x5.jpg",
+        "bytes": "<76 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_fr-FR_4x5.jpg",
+        "bytes": "<73 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_fr-FR_4x5.jpg",
+        "bytes": "<76 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_fr-FR_4x5.jpg",
+        "bytes": "<69 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_fr-FR_9x16.jpg",
+        "bytes": "<86 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_fr-FR_9x16.jpg",
+        "bytes": "<85 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_fr-FR_9x16.jpg",
+        "bytes": "<87 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_fr-FR_9x16.jpg",
+        "bytes": "<82 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_es-ES_4x5.jpg",
+        "bytes": "<75 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_es-ES_4x5.jpg",
+        "bytes": "<70 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_es-ES_4x5.jpg",
+        "bytes": "<73 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_es-ES_4x5.jpg",
+        "bytes": "<70 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_es-ES_9x16.jpg",
+        "bytes": "<86 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_es-ES_9x16.jpg",
+        "bytes": "<81 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_es-ES_9x16.jpg",
+        "bytes": "<85 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_es-ES_9x16.jpg",
+        "bytes": "<80 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_pt-BR_4x5.jpg",
+        "bytes": "<77 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_pt-BR_4x5.jpg",
+        "bytes": "<73 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_pt-BR_4x5.jpg",
+        "bytes": "<76 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_pt-BR_4x5.jpg",
+        "bytes": "<71 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_pt-BR_9x16.jpg",
+        "bytes": "<89 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_pt-BR_9x16.jpg",
+        "bytes": "<85 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_pt-BR_9x16.jpg",
+        "bytes": "<88 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_pt-BR_9x16.jpg",
+        "bytes": "<80 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_it-IT_4x5.jpg",
+        "bytes": "<74 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_it-IT_4x5.jpg",
+        "bytes": "<71 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_it-IT_4x5.jpg",
+        "bytes": "<74 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_it-IT_4x5.jpg",
+        "bytes": "<68 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c1_it-IT_9x16.jpg",
+        "bytes": "<86 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c2_it-IT_9x16.jpg",
+        "bytes": "<81 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c3_it-IT_9x16.jpg",
+        "bytes": "<85 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adimages",
+      "params": {
+        "name": "c4_it-IT_9x16.jpg",
+        "bytes": "<78 KB base64>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/campaigns",
+      "params": {
+        "name": "Fitora | creative test | 2026-12-08",
+        "objective": "OUTCOME_TRAFFIC",
+        "status": "PAUSED",
+        "special_ad_categories": [],
+        "is_adset_budget_sharing_enabled": false
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "en-US | Feed | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "US"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "feed"
+          ],
+          "instagram_positions": [
+            "stream"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_en-US_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_1",
+            "link": "https://example.com/fitora",
+            "message": "28 days of 15-minute wall pilates at home. Low-impact, beginner-friendly, made for your level. Day 1 starts today.",
+            "name": "Join the 28-Day Wall Pilates Challenge",
+            "description": "15 minutes a day, just you and a wall. No gym, no jumping.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 4x5",
+        "adset_id": "dryrun_adsets_50",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_51"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_en-US_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_2",
+            "link": "https://example.com/fitora",
+            "message": "No floor work, no jumping, no gym. Just a chair and 15 calm minutes that feel good on your knees and back.",
+            "name": "Knees not up for squats? Try chair yoga",
+            "description": "Gentle 15-minute routines you can do seated, at home, at your pace.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 4x5",
+        "adset_id": "dryrun_adsets_50",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_53"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_en-US_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_3",
+            "link": "https://example.com/fitora",
+            "message": "No treadmill, no weather check. Press play, walk along to the beat for 15 minutes, done before the kids wake up.",
+            "name": "Why women are walking in the living room",
+            "description": "15-minute indoor walks you can do in socks, rain or shine.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 4x5",
+        "adset_id": "dryrun_adsets_50",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_55"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_en-US_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_4",
+            "link": "https://example.com/fitora",
+            "message": "Take a 1-minute quiz, get a plan for your age, goal and level. Try every workout and recipe free for 7 days, then yearly.",
+            "name": "Your 15-minute plan, free for 7 days",
+            "description": "Wall pilates, chair yoga, walks and easy recipes, built for you.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 4x5",
+        "adset_id": "dryrun_adsets_50",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_57"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "en-US | Reels & Stories | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "US"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "story",
+            "facebook_reels"
+          ],
+          "instagram_positions": [
+            "story",
+            "reels"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_en-US_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_5",
+            "link": "https://example.com/fitora",
+            "message": "28 days of 15-minute wall pilates at home. Low-impact, beginner-friendly, made for your level. Day 1 starts today.",
+            "name": "Join the 28-Day Wall Pilates Challenge",
+            "description": "15 minutes a day, just you and a wall. No gym, no jumping.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 9x16",
+        "adset_id": "dryrun_adsets_59",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_60"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_en-US_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_6",
+            "link": "https://example.com/fitora",
+            "message": "No floor work, no jumping, no gym. Just a chair and 15 calm minutes that feel good on your knees and back.",
+            "name": "Knees not up for squats? Try chair yoga",
+            "description": "Gentle 15-minute routines you can do seated, at home, at your pace.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 9x16",
+        "adset_id": "dryrun_adsets_59",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_62"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_en-US_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_7",
+            "link": "https://example.com/fitora",
+            "message": "No treadmill, no weather check. Press play, walk along to the beat for 15 minutes, done before the kids wake up.",
+            "name": "Why women are walking in the living room",
+            "description": "15-minute indoor walks you can do in socks, rain or shine.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 9x16",
+        "adset_id": "dryrun_adsets_59",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_64"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_en-US_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_8",
+            "link": "https://example.com/fitora",
+            "message": "Take a 1-minute quiz, get a plan for your age, goal and level. Try every workout and recipe free for 7 days, then yearly.",
+            "name": "Your 15-minute plan, free for 7 days",
+            "description": "Wall pilates, chair yoga, walks and easy recipes, built for you.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 9x16",
+        "adset_id": "dryrun_adsets_59",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_66"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "de-DE | Feed | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "DE",
+              "AT"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "feed"
+          ],
+          "instagram_positions": [
+            "stream"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_de-DE_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_9",
+            "link": "https://example.com/fitora",
+            "message": "28 Tage Wall Pilates zu Hause, je 15 Minuten. Sanft, einsteigerfreundlich, passend zu deinem Level. Tag 1 startet heute.",
+            "name": "Mach mit: 28 Tage Wall-Pilates-Challenge",
+            "description": "15 Minuten am Tag, nur du und eine Wand. Kein Gym, kein Hüpfen.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 4x5",
+        "adset_id": "dryrun_adsets_68",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_69"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_de-DE_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_10",
+            "link": "https://example.com/fitora",
+            "message": "Keine Matte, kein Hüpfen, kein Gym. Nur ein Stuhl und 15 ruhige Minuten, die sich für Knie und Rücken gut anfühlen.",
+            "name": "Knie sagen Nein zu Squats? Stuhl-Yoga!",
+            "description": "Sanfte 15-Minuten-Routinen im Sitzen – zu Hause, in deinem Tempo.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 4x5",
+        "adset_id": "dryrun_adsets_68",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_71"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_de-DE_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_11",
+            "link": "https://example.com/fitora",
+            "message": "Kein Laufband, kein Blick aufs Wetter. Play drücken, 15 Minuten im Takt walken – fertig, bevor die Kids aufwachen.",
+            "name": "Warum Frauen jetzt im Wohnzimmer walken",
+            "description": "15 Minuten Indoor-Walking in Socken – bei jedem Wetter.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 4x5",
+        "adset_id": "dryrun_adsets_68",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_73"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_de-DE_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_12",
+            "link": "https://example.com/fitora",
+            "message": "Mach das 1-Minuten-Quiz: Dein Plan für dein Alter, Ziel und Level. Alle Workouts & Rezepte 7 Tage gratis, dann im Jahresabo.",
+            "name": "Dein 15-Minuten-Plan, 7 Tage gratis",
+            "description": "Wand-Pilates, Stuhl-Yoga, Walks und einfache Rezepte – ganz für dich.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 4x5",
+        "adset_id": "dryrun_adsets_68",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_75"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "de-DE | Reels & Stories | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "DE",
+              "AT"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "story",
+            "facebook_reels"
+          ],
+          "instagram_positions": [
+            "story",
+            "reels"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_de-DE_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_13",
+            "link": "https://example.com/fitora",
+            "message": "28 Tage Wall Pilates zu Hause, je 15 Minuten. Sanft, einsteigerfreundlich, passend zu deinem Level. Tag 1 startet heute.",
+            "name": "Mach mit: 28 Tage Wall-Pilates-Challenge",
+            "description": "15 Minuten am Tag, nur du und eine Wand. Kein Gym, kein Hüpfen.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 9x16",
+        "adset_id": "dryrun_adsets_77",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_78"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_de-DE_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_14",
+            "link": "https://example.com/fitora",
+            "message": "Keine Matte, kein Hüpfen, kein Gym. Nur ein Stuhl und 15 ruhige Minuten, die sich für Knie und Rücken gut anfühlen.",
+            "name": "Knie sagen Nein zu Squats? Stuhl-Yoga!",
+            "description": "Sanfte 15-Minuten-Routinen im Sitzen – zu Hause, in deinem Tempo.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 9x16",
+        "adset_id": "dryrun_adsets_77",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_80"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_de-DE_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_15",
+            "link": "https://example.com/fitora",
+            "message": "Kein Laufband, kein Blick aufs Wetter. Play drücken, 15 Minuten im Takt walken – fertig, bevor die Kids aufwachen.",
+            "name": "Warum Frauen jetzt im Wohnzimmer walken",
+            "description": "15 Minuten Indoor-Walking in Socken – bei jedem Wetter.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 9x16",
+        "adset_id": "dryrun_adsets_77",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_82"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_de-DE_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_16",
+            "link": "https://example.com/fitora",
+            "message": "Mach das 1-Minuten-Quiz: Dein Plan für dein Alter, Ziel und Level. Alle Workouts & Rezepte 7 Tage gratis, dann im Jahresabo.",
+            "name": "Dein 15-Minuten-Plan, 7 Tage gratis",
+            "description": "Wand-Pilates, Stuhl-Yoga, Walks und einfache Rezepte – ganz für dich.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 9x16",
+        "adset_id": "dryrun_adsets_77",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_84"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "fr-FR | Feed | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "FR",
+              "BE"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "feed"
+          ],
+          "instagram_positions": [
+            "stream"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_fr-FR_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_17",
+            "link": "https://example.com/fitora",
+            "message": "28 jours de Pilates au mur, 15 min chez toi. Doux, idéal pour débuter, adapté à ton niveau. Le jour 1, c'est aujourd'hui.",
+            "name": "Rejoins le défi 28 jours de Pilates au mur",
+            "description": "15 minutes par jour, juste toi et un mur. Pas de salle, pas de sauts.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 4x5",
+        "adset_id": "dryrun_adsets_86",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_87"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_fr-FR_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_18",
+            "link": "https://example.com/fitora",
+            "message": "Pas de tapis, pas de sauts, pas de salle. Juste une chaise et 15 minutes de douceur pour tes genoux et ton dos.",
+            "name": "Tes genoux boudent les squats ? Yoga assis",
+            "description": "Des séances douces de 15 min sur une chaise, chez toi, à ton rythme.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 4x5",
+        "adset_id": "dryrun_adsets_86",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_89"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_fr-FR_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_19",
+            "link": "https://example.com/fitora",
+            "message": "Ni tapis de course, ni météo à vérifier. Lance la séance, marche en rythme 15 min : fini avant le réveil des enfants.",
+            "name": "Pourquoi elles marchent dans leur salon",
+            "description": "15 minutes de marche à la maison, en chaussettes, qu'il pleuve ou non.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 4x5",
+        "adset_id": "dryrun_adsets_86",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_91"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_fr-FR_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_20",
+            "link": "https://example.com/fitora",
+            "message": "Fais le quiz (1 min) : ton programme selon ton âge, objectif et niveau. Tout est offert 7 jours, puis abonnement annuel.",
+            "name": "Ton programme 15 min, 7 jours offerts",
+            "description": "Pilates au mur, yoga sur chaise, marche et recettes faciles, pour toi.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 4x5",
+        "adset_id": "dryrun_adsets_86",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_93"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "fr-FR | Reels & Stories | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "FR",
+              "BE"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "story",
+            "facebook_reels"
+          ],
+          "instagram_positions": [
+            "story",
+            "reels"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_fr-FR_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_21",
+            "link": "https://example.com/fitora",
+            "message": "28 jours de Pilates au mur, 15 min chez toi. Doux, idéal pour débuter, adapté à ton niveau. Le jour 1, c'est aujourd'hui.",
+            "name": "Rejoins le défi 28 jours de Pilates au mur",
+            "description": "15 minutes par jour, juste toi et un mur. Pas de salle, pas de sauts.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 9x16",
+        "adset_id": "dryrun_adsets_95",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_96"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_fr-FR_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_22",
+            "link": "https://example.com/fitora",
+            "message": "Pas de tapis, pas de sauts, pas de salle. Juste une chaise et 15 minutes de douceur pour tes genoux et ton dos.",
+            "name": "Tes genoux boudent les squats ? Yoga assis",
+            "description": "Des séances douces de 15 min sur une chaise, chez toi, à ton rythme.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 9x16",
+        "adset_id": "dryrun_adsets_95",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_98"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_fr-FR_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_23",
+            "link": "https://example.com/fitora",
+            "message": "Ni tapis de course, ni météo à vérifier. Lance la séance, marche en rythme 15 min : fini avant le réveil des enfants.",
+            "name": "Pourquoi elles marchent dans leur salon",
+            "description": "15 minutes de marche à la maison, en chaussettes, qu'il pleuve ou non.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 9x16",
+        "adset_id": "dryrun_adsets_95",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_100"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_fr-FR_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_24",
+            "link": "https://example.com/fitora",
+            "message": "Fais le quiz (1 min) : ton programme selon ton âge, objectif et niveau. Tout est offert 7 jours, puis abonnement annuel.",
+            "name": "Ton programme 15 min, 7 jours offerts",
+            "description": "Pilates au mur, yoga sur chaise, marche et recettes faciles, pour toi.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 9x16",
+        "adset_id": "dryrun_adsets_95",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_102"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "es-ES | Feed | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "ES"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "feed"
+          ],
+          "instagram_positions": [
+            "stream"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_es-ES_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_25",
+            "link": "https://example.com/fitora",
+            "message": "28 días de Pilates en pared, 15 minutos en casa. Bajo impacto, para principiantes y adaptado a tu nivel. El día 1 es hoy.",
+            "name": "Únete al reto: 28 días de Pilates en pared",
+            "description": "15 minutos al día, solo tú y una pared. Sin gimnasio, sin saltos.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 4x5",
+        "adset_id": "dryrun_adsets_104",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_105"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_es-ES_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_26",
+            "link": "https://example.com/fitora",
+            "message": "Sin esterilla, sin saltos, sin gym. Solo una silla y 15 minutos tranquilos que sientan bien a tus rodillas y tu espalda.",
+            "name": "¿Rodillas vs. sentadillas? Yoga en silla",
+            "description": "Rutinas suaves de 15 minutos sin levantarte, en casa y a tu ritmo.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 4x5",
+        "adset_id": "dryrun_adsets_104",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_107"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_es-ES_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_27",
+            "link": "https://example.com/fitora",
+            "message": "Sin cinta de correr ni mirar el tiempo. Dale al play, camina al ritmo 15 minutos: listo antes de que despierten los niños.",
+            "name": "Por qué las mujeres caminan por el salón",
+            "description": "15 minutos de caminata en casa, en calcetines, llueva o haga sol.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 4x5",
+        "adset_id": "dryrun_adsets_104",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_109"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_es-ES_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_28",
+            "link": "https://example.com/fitora",
+            "message": "Haz el test de 1 minuto: tu plan según tu edad, objetivo y nivel. Entrenos y recetas gratis 7 días, luego suscripción anual.",
+            "name": "Tu plan de 15 minutos: 7 días gratis",
+            "description": "Pilates de pared, yoga en silla, paseos y recetas fáciles, a tu medida.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 4x5",
+        "adset_id": "dryrun_adsets_104",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_111"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "es-ES | Reels & Stories | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "ES"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "story",
+            "facebook_reels"
+          ],
+          "instagram_positions": [
+            "story",
+            "reels"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_es-ES_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_29",
+            "link": "https://example.com/fitora",
+            "message": "28 días de Pilates en pared, 15 minutos en casa. Bajo impacto, para principiantes y adaptado a tu nivel. El día 1 es hoy.",
+            "name": "Únete al reto: 28 días de Pilates en pared",
+            "description": "15 minutos al día, solo tú y una pared. Sin gimnasio, sin saltos.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 9x16",
+        "adset_id": "dryrun_adsets_113",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_114"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_es-ES_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_30",
+            "link": "https://example.com/fitora",
+            "message": "Sin esterilla, sin saltos, sin gym. Solo una silla y 15 minutos tranquilos que sientan bien a tus rodillas y tu espalda.",
+            "name": "¿Rodillas vs. sentadillas? Yoga en silla",
+            "description": "Rutinas suaves de 15 minutos sin levantarte, en casa y a tu ritmo.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 9x16",
+        "adset_id": "dryrun_adsets_113",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_116"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_es-ES_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_31",
+            "link": "https://example.com/fitora",
+            "message": "Sin cinta de correr ni mirar el tiempo. Dale al play, camina al ritmo 15 minutos: listo antes de que despierten los niños.",
+            "name": "Por qué las mujeres caminan por el salón",
+            "description": "15 minutos de caminata en casa, en calcetines, llueva o haga sol.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 9x16",
+        "adset_id": "dryrun_adsets_113",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_118"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_es-ES_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_32",
+            "link": "https://example.com/fitora",
+            "message": "Haz el test de 1 minuto: tu plan según tu edad, objetivo y nivel. Entrenos y recetas gratis 7 días, luego suscripción anual.",
+            "name": "Tu plan de 15 minutos: 7 días gratis",
+            "description": "Pilates de pared, yoga en silla, paseos y recetas fáciles, a tu medida.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 9x16",
+        "adset_id": "dryrun_adsets_113",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_120"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "pt-BR | Feed | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "BR"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "feed"
+          ],
+          "instagram_positions": [
+            "stream"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_pt-BR_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_33",
+            "link": "https://example.com/fitora",
+            "message": "28 dias de Pilates na parede, 15 minutos em casa. Baixo impacto, para iniciantes e no seu nível. O dia 1 começa hoje.",
+            "name": "Vem pro desafio 28 dias: Pilates na parede",
+            "description": "15 minutos por dia, só você e uma parede. Sem academia, sem pulos.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 4x5",
+        "adset_id": "dryrun_adsets_122",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_123"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_pt-BR_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_34",
+            "link": "https://example.com/fitora",
+            "message": "Sem colchonete, sem pulos, sem academia. Só uma cadeira e 15 minutos tranquilos que pegam leve com os joelhos e as costas.",
+            "name": "Joelho não curte agachar? Yoga na cadeira",
+            "description": "Treinos leves de 15 min sem sair da cadeira, em casa e no seu ritmo.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 4x5",
+        "adset_id": "dryrun_adsets_122",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_125"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_pt-BR_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_35",
+            "link": "https://example.com/fitora",
+            "message": "Sem esteira, sem depender do tempo. Dê o play, caminhe no ritmo por 15 minutos e pronto: tudo antes das crianças acordarem.",
+            "name": "Por que as mulheres caminham na sala",
+            "description": "Caminhadas de 15 minutos em casa, de meia, faça chuva ou faça sol.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 4x5",
+        "adset_id": "dryrun_adsets_122",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_127"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_pt-BR_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_36",
+            "link": "https://example.com/fitora",
+            "message": "Faça o quiz de 1 min e receba um plano pra sua idade, meta e nível. Teste tudo grátis por 7 dias, depois assinatura anual.",
+            "name": "Seu plano de 15 minutos, 7 dias grátis",
+            "description": "Pilates na parede, yoga na cadeira, caminhadas e receitas sob medida.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 4x5",
+        "adset_id": "dryrun_adsets_122",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_129"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "pt-BR | Reels & Stories | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "BR"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "story",
+            "facebook_reels"
+          ],
+          "instagram_positions": [
+            "story",
+            "reels"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_pt-BR_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_37",
+            "link": "https://example.com/fitora",
+            "message": "28 dias de Pilates na parede, 15 minutos em casa. Baixo impacto, para iniciantes e no seu nível. O dia 1 começa hoje.",
+            "name": "Vem pro desafio 28 dias: Pilates na parede",
+            "description": "15 minutos por dia, só você e uma parede. Sem academia, sem pulos.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 9x16",
+        "adset_id": "dryrun_adsets_131",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_132"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_pt-BR_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_38",
+            "link": "https://example.com/fitora",
+            "message": "Sem colchonete, sem pulos, sem academia. Só uma cadeira e 15 minutos tranquilos que pegam leve com os joelhos e as costas.",
+            "name": "Joelho não curte agachar? Yoga na cadeira",
+            "description": "Treinos leves de 15 min sem sair da cadeira, em casa e no seu ritmo.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 9x16",
+        "adset_id": "dryrun_adsets_131",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_134"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_pt-BR_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_39",
+            "link": "https://example.com/fitora",
+            "message": "Sem esteira, sem depender do tempo. Dê o play, caminhe no ritmo por 15 minutos e pronto: tudo antes das crianças acordarem.",
+            "name": "Por que as mulheres caminham na sala",
+            "description": "Caminhadas de 15 minutos em casa, de meia, faça chuva ou faça sol.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 9x16",
+        "adset_id": "dryrun_adsets_131",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_136"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_pt-BR_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_40",
+            "link": "https://example.com/fitora",
+            "message": "Faça o quiz de 1 min e receba um plano pra sua idade, meta e nível. Teste tudo grátis por 7 dias, depois assinatura anual.",
+            "name": "Seu plano de 15 minutos, 7 dias grátis",
+            "description": "Pilates na parede, yoga na cadeira, caminhadas e receitas sob medida.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 9x16",
+        "adset_id": "dryrun_adsets_131",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_138"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "it-IT | Feed | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "IT"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "feed"
+          ],
+          "instagram_positions": [
+            "stream"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_it-IT_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_41",
+            "link": "https://example.com/fitora",
+            "message": "28 giorni di Wall Pilates, 15 minuti a casa. Basso impatto, perfetto per chi inizia, su misura per te. Il giorno 1 è oggi.",
+            "name": "Sfida Wall Pilates di 28 giorni: ci stai?",
+            "description": "15 minuti al giorno, solo tu e un muro. Niente palestra, niente salti.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 4x5",
+        "adset_id": "dryrun_adsets_140",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_141"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_it-IT_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_42",
+            "link": "https://example.com/fitora",
+            "message": "Niente tappetino, niente salti, niente palestra. Solo una sedia e 15 minuti tranquilli, delicati con ginocchia e schiena.",
+            "name": "Ginocchia vs squat? Yoga sulla sedia",
+            "description": "Routine dolci di 15 minuti senza alzarti, a casa e al tuo ritmo.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 4x5",
+        "adset_id": "dryrun_adsets_140",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_143"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_it-IT_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_43",
+            "link": "https://example.com/fitora",
+            "message": "Niente tapis roulant e il meteo non conta. Premi play, cammina a ritmo per 15 minuti: fatto prima che i bimbi si sveglino.",
+            "name": "Perché le donne camminano in salotto",
+            "description": "Camminate da 15 minuti in casa, in calzini, con il sole o la pioggia.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 4x5",
+        "adset_id": "dryrun_adsets_140",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_145"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_it-IT_4x5",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_44",
+            "link": "https://example.com/fitora",
+            "message": "Fai il quiz da 1 minuto: piano su misura per età, obiettivo e livello. Prova tutto gratis 7 giorni, poi abbonamento annuale.",
+            "name": "Il tuo piano da 15 min, 7 giorni gratis",
+            "description": "Pilates al muro, yoga sulla sedia, camminate e ricette facili, per te.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 4x5",
+        "adset_id": "dryrun_adsets_140",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_147"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adsets",
+      "params": {
+        "name": "it-IT | Reels & Stories | 2026-12-08",
+        "campaign_id": "dryrun_campaigns_49",
+        "daily_budget": 2000,
+        "billing_event": "IMPRESSIONS",
+        "optimization_goal": "LINK_CLICKS",
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "status": "PAUSED",
+        "destination_type": "WEBSITE",
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "IT"
+            ]
+          },
+          "age_min": 30,
+          "age_max": 55,
+          "genders": [
+            2
+          ],
+          "publisher_platforms": [
+            "facebook",
+            "instagram"
+          ],
+          "facebook_positions": [
+            "story",
+            "facebook_reels"
+          ],
+          "instagram_positions": [
+            "story",
+            "reels"
+          ],
+          "targeting_automation": {
+            "advantage_audience": 0
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c1_it-IT_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_45",
+            "link": "https://example.com/fitora",
+            "message": "28 giorni di Wall Pilates, 15 minuti a casa. Basso impatto, perfetto per chi inizia, su misura per te. Il giorno 1 è oggi.",
+            "name": "Sfida Wall Pilates di 28 giorni: ci stai?",
+            "description": "15 minuti al giorno, solo tu e un muro. Niente palestra, niente salti.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c1 | Wall pilates 28-day challenge | challenge | 9x16",
+        "adset_id": "dryrun_adsets_149",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_150"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c2_it-IT_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_46",
+            "link": "https://example.com/fitora",
+            "message": "Niente tappetino, niente salti, niente palestra. Solo una sedia e 15 minuti tranquilli, delicati con ginocchia e schiena.",
+            "name": "Ginocchia vs squat? Yoga sulla sedia",
+            "description": "Routine dolci di 15 minuti senza alzarti, a casa e al tuo ritmo.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c2 | Chair yoga, gentle on knees | pain_point | 9x16",
+        "adset_id": "dryrun_adsets_149",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_152"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c3_it-IT_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_47",
+            "link": "https://example.com/fitora",
+            "message": "Niente tapis roulant e il meteo non conta. Premi play, cammina a ritmo per 15 minuti: fatto prima che i bimbi si sveglino.",
+            "name": "Perché le donne camminano in salotto",
+            "description": "Camminate da 15 minuti in casa, in calzini, con il sole o la pioggia.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c3 | Indoor walking workouts | curiosity | 9x16",
+        "adset_id": "dryrun_adsets_149",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_154"
+        },
+        "status": "PAUSED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/adcreatives",
+      "params": {
+        "name": "c4_it-IT_9x16",
+        "object_story_spec": {
+          "page_id": "DRY_RUN_PAGE",
+          "link_data": {
+            "image_hash": "dryrun_hash_48",
+            "link": "https://example.com/fitora",
+            "message": "Fai il quiz da 1 minuto: piano su misura per età, obiettivo e livello. Prova tutto gratis 7 giorni, poi abbonamento annuale.",
+            "name": "Il tuo piano da 15 min, 7 giorni gratis",
+            "description": "Pilates al muro, yoga sulla sedia, camminate e ricette facili, per te.",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://example.com/fitora"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "act_DRY_RUN/ads",
+      "params": {
+        "name": "c4 | Personalised plan plus free trial | offer | 9x16",
+        "adset_id": "dryrun_adsets_149",
+        "creative": {
+          "creative_id": "dryrun_adcreatives_156"
+        },
+        "status": "PAUSED"
+      }
+    }
+  ]
+}
