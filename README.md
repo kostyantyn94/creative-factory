@@ -3,6 +3,9 @@
 AI creative production for mobile user acquisition, built with **Node.js (TypeScript) and n8n**: competitor ads in, a
 localized creative test out, and a watch on it afterwards.
 
+**▶ See the output of a real run: [kostyantyn94.github.io/creative-factory](https://kostyantyn94.github.io/creative-factory/)**
+(108 creatives in 6 languages, 36 voiced videos, the Meta launch plan, the fatigue watch).
+
 1. **Research.** Pulls competitor ads from the Meta Ad Library. Claude labels each ad's angle, hook type and offer.
    Angles are then ranked by how long competitors keep paying for them.
 2. **Concepts.** Claude writes ad concepts from that market data: headline, subline, CTA, primary text, voiceover,
