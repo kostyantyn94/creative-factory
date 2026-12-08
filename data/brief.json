@@ -1,0 +1,101 @@
+{
+  "app": {
+    "name": "Fitora",
+    "category": "Health & Fitness, subscription",
+    "pitch": "Fitora is a fictional home-workout app: 15-minute low-impact routines (wall pilates, chair yoga, walking workouts) and a simple meal plan, personalised after a 1-minute quiz.",
+    "store_url": "https://example.com/fitora",
+    "offer": "7-day free trial, then a yearly subscription"
+  },
+  "audience": "Women 30-55, beginners or returning after a long break, little free time, no gym, want to lose weight and feel stronger without hard workouts.",
+  "usps": [
+    "15 minutes a day, at home, no equipment",
+    "low-impact: safe for knees and back",
+    "plan adapts to age, weight goal and fitness level",
+    "meal plan with simple recipes included"
+  ],
+  "brand": {
+    "primary": "#3A1D6E",
+    "accent": "#FF6B4A",
+    "text": "#FFFFFF"
+  },
+  "base_locale": "en-US",
+  "locales": [
+    {
+      "code": "en-US",
+      "language": "English (US)",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "code": "de-DE",
+      "language": "German",
+      "countries": [
+        "DE",
+        "AT"
+      ]
+    },
+    {
+      "code": "fr-FR",
+      "language": "French",
+      "countries": [
+        "FR",
+        "BE"
+      ]
+    },
+    {
+      "code": "es-ES",
+      "language": "Spanish (Spain)",
+      "countries": [
+        "ES"
+      ]
+    },
+    {
+      "code": "pt-BR",
+      "language": "Portuguese (Brazil)",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "code": "it-IT",
+      "language": "Italian",
+      "countries": [
+        "IT"
+      ]
+    }
+  ],
+  "formats": [
+    "1x1",
+    "4x5",
+    "9x16"
+  ],
+  "concepts": 4,
+  "limits": {
+    "headline": 42,
+    "subline": 72,
+    "cta": 18,
+    "voiceover": 170,
+    "primary_text": 125
+  },
+  "competitor_search": {
+    "terms": [
+      "wall pilates",
+      "home workout app",
+      "lose weight at home"
+    ],
+    "countries": [
+      "DE",
+      "FR",
+      "ES",
+      "IT"
+    ]
+  },
+  "targeting": {
+    "age_min": 30,
+    "age_max": 55,
+    "genders": [
+      2
+    ]
+  }
+}

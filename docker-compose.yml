@@ -1,0 +1,32 @@
+services:
+  # The creative engine: research, generation, rendering, launch, fatigue. HTTP API + review gallery on :8787.
+  factory:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./out:/app/out
+    ports:
+      - "8787:8787"
+
+  # Orchestration: schedules, the request form, notifications. Workflows are imported from ./n8n/workflows.
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:latest
+    depends_on: [factory]
+    ports:
+      - "5678:5678"
+    environment:
+      FACTORY_URL: http://factory:8787
+      NOTIFY_WEBHOOK_URL: ${NOTIFY_WEBHOOK_URL:-}
+      N8N_BLOCK_ENV_ACCESS_IN_NODE: "false"
+      N8N_SECURE_COOKIE: "false"
+      N8N_RUNNERS_ENABLED: "true"
+      GENERIC_TIMEZONE: ${TZ:-Europe/Kyiv}
+      WEBHOOK_URL: http://localhost:5678/
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./n8n:/import:ro
+
+volumes:
+  n8n_data:

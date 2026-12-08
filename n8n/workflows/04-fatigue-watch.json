@@ -1,0 +1,161 @@
+{
+  "id": "cf04fatigue00001",
+  "name": "CF 04 Fatigue watch",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 04 Fatigue watch\nEvery morning: daily insights per live ad. Fatigued (CTR well below its own peak while frequency climbs, or CPI drifting over target) are marked on the board and get replacement concepts on the same angle with new hooks; cheap stable ads are flagged for scaling.",
+        "width": 520,
+        "height": 140,
+        "color": 7
+      },
+      "name": "Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        40,
+        -180
+      ],
+      "id": "cf04fatigue00001-01"
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 10,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      },
+      "name": "Every day 10:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        40,
+        40
+      ],
+      "id": "cf04fatigue00001-02"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.FACTORY_URL + '/fatigue' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ autoReplace: true, replacements: 2 }) }}",
+        "options": {
+          "timeout": 1800000
+        }
+      },
+      "name": "Check fatigue",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        300,
+        40
+      ],
+      "id": "cf04fatigue00001-03"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ ($json.fatigued.length + $json.scale.length) > 0 && !!$env.NOTIFY_WEBHOOK_URL }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "Anything to act on?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        560,
+        40
+      ],
+      "id": "cf04fatigue00001-04"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.NOTIFY_WEBHOOK_URL }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: 'Creative check: ' + $json.checked + ' live ads.\\nFatigued (replacements are on the board): ' + ($json.fatigued.map((f) => f.creative_id).join(', ') || 'none') + '\\nScale candidates: ' + ($json.scale.map((s) => s.creative_id).join(', ') || 'none') }) }}",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "name": "Post fatigue report",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        820,
+        40
+      ],
+      "onError": "continueRegularOutput",
+      "id": "cf04fatigue00001-05"
+    }
+  ],
+  "connections": {
+    "Every day 10:00": {
+      "main": [
+        [
+          {
+            "node": "Check fatigue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check fatigue": {
+      "main": [
+        [
+          {
+            "node": "Anything to act on?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anything to act on?": {
+      "main": [
+        [
+          {
+            "node": "Post fatigue report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "errorWorkflow": "cf05errors000001"
+  },
+  "active": false,
+  "pinData": {},
+  "tags": []
+}

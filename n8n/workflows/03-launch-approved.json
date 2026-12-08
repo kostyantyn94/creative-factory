@@ -1,0 +1,159 @@
+{
+  "id": "cf03launch000001",
+  "name": "CF 03 Launch approved creatives",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 03 Launch approved\nEvery 30 minutes: pull statuses from the Airtable board; creatives a person approved become Meta ads (one ad set per locale and placement, 4:5 for feed, 9:16 for Reels and Stories), all PAUSED, so a person starts spend in Ads Manager.",
+        "width": 520,
+        "height": 140,
+        "color": 7
+      },
+      "name": "Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        40,
+        -180
+      ],
+      "id": "cf03launch000001-01"
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 30
+            }
+          ]
+        }
+      },
+      "name": "Every 30 min",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        40,
+        40
+      ],
+      "id": "cf03launch000001-02"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.FACTORY_URL + '/launch' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({}) }}",
+        "options": {
+          "timeout": 600000
+        }
+      },
+      "name": "Launch",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        300,
+        40
+      ],
+      "id": "cf03launch000001-03"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ ($json.ads || 0) > 0 && !!$env.NOTIFY_WEBHOOK_URL }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "Launched any?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        560,
+        40
+      ],
+      "id": "cf03launch000001-04"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.NOTIFY_WEBHOOK_URL }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: ($json.dry_run ? '[dry run] ' : '') + $json.ads + ' new paused ads in ' + $json.ad_sets + ' ad sets, campaign ' + $json.campaign_id + '. Review and start them in Ads Manager.' }) }}",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "name": "Post launch",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        820,
+        40
+      ],
+      "onError": "continueRegularOutput",
+      "id": "cf03launch000001-05"
+    }
+  ],
+  "connections": {
+    "Every 30 min": {
+      "main": [
+        [
+          {
+            "node": "Launch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Launch": {
+      "main": [
+        [
+          {
+            "node": "Launched any?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Launched any?": {
+      "main": [
+        [
+          {
+            "node": "Post launch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "errorWorkflow": "cf05errors000001"
+  },
+  "active": false,
+  "pinData": {},
+  "tags": []
+}
